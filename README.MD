@@ -23,9 +23,7 @@
 
 ## ผลการทดสอบการทำงาน
 ### ภาพแสดงสถานะระบบตอนปกติ (Online)
-![Server Online]
 ![alt text](<Screenshot 2026-12-04 095933.png>)
 
 ### ภาพแสดงสถานะระบบตอนจำลองการล่ม (Offline)
-![Server Offline]
 ![alt text](<Screenshot 2026-12-04 102612.png>)
